@@ -1,0 +1,331 @@
+/* Styles globaux pour le thème noir et blanc */
+* {
+  box-sizing: border-box;
+}
+
+/* Override des couleurs par défaut des composants */
+.bg-\[#0b1220\] {
+  background-color: #000000 !important;
+}
+
+.bg-\[#0f172a\] {
+  background-color: #000000 !important;
+}
+
+.border-white\/20 {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.bg-blue-900\/40 {
+  background-color: rgba(30, 58, 138, 0.4) !important; /* blue-900/40 */
+}
+
+.text-blue-300 {
+  color: #93c5fd !important; /* blue-300 */
+}
+
+.text-slate-100 {
+  color: #000000 !important;
+}
+
+.text-neutral-200 {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Assurer que tous les textes sont noirs - règles plus spécifiques */
+.text-white {
+  color: #000000 !important;
+}
+
+/* Override spécifique pour CometCardDemo */
+.comet-card-demo,
+.comet-card-demo *,
+.comet-card-demo p,
+.comet-card-demo span,
+.comet-card-demo h1,
+.comet-card-demo h2,
+.comet-card-demo h3,
+.comet-card-demo h4,
+.comet-card-demo h5,
+.comet-card-demo h6,
+.comet-card-demo div {
+  color: #000000 !important;
+}
+
+.comet-card-demo .shiny-text {
+  color: #000000 !important;
+}
+
+/* Override spécifique pour les éléments de timeline */
+.timeline-demo * {
+  color: #000000 !important;
+}
+
+.timeline-demo p {
+  color: #000000 !important;
+}
+
+.timeline-demo span {
+  color: #000000 !important;
+}
+
+.timeline-demo h1, .timeline-demo h2, .timeline-demo h3, .timeline-demo h4, .timeline-demo h5, .timeline-demo h6 {
+  color: #000000 !important;
+}
+
+/* Override pour tous les éléments avec text-white */
+*[class*="text-white"] {
+  color: #000000 !important;
+}
+
+/* Assurer que tous les arrière-plans sont noirs */
+.bg-black {
+  background-color: #000000 !important;
+}
+
+/* Override des couleurs de hover */
+.group-hover\:border-blue-600 {
+  border-color: #2563eb !important; /* blue-600 */
+}
+
+/* Assurer la cohérence des bordures */
+.border-white\/20 {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.border-white\/30 {
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.border-white\/40 {
+  border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+/* Assurer la cohérence des arrière-plans */
+.bg-white\/10 {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.bg-white\/20 {
+  background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Override des couleurs de texte */
+.text-white\/80 {
+  color: rgba(0, 0, 0, 0.8) !important;
+}
+
+/* Assurer que les ombres sont cohérentes */
+.shadow-lg {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Override des couleurs de hover pour les cartes */
+.hover\:bg-\[var\(--hover-bg\,rgba\(59\,130\,246\,0\.15\)\)\] {
+  background-color: rgba(59, 130, 246, 0.15) !important; /* blue-500 at 15% */
+}
+
+/* Assurer que les liens sont blancs */
+a {
+  color: #000000 !important;
+}
+
+a:hover {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Override des couleurs de focus */
+.focus\:ring-blue-500 {
+  --tw-ring-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+/* Assurer la cohérence des transitions */
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+  transition-duration: 150ms !important;
+}
+
+/* Override des couleurs de texte pour les descriptions */
+.text-sm {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Assurer que les images ont des bordures cohérentes */
+img {
+  border-radius: 8px !important;
+}
+
+/* Override des couleurs de background pour les sections */
+section {
+  background-color: #000000 !important;
+}
+
+/* Assurer que les divs principaux sont noirs */
+div[class*="bg-"] {
+  background-color: #000000 !important;
+}
+
+/* Override spécifique pour les composants Aceternity */
+.\[--hover-bg\:rgba\(59\,130\,246\,0\.15\)\] {
+  --hover-bg: rgba(59, 130, 246, 0.15) !important; /* blue-500 at 15% */
+}
+
+/* Timeline - Forcer le fond blanc */
+.bg-\[#38414a\] {
+  background-color: #ffffff !important;
+}
+
+/* TimelineDemo - Forcer le fond blanc */
+.timeline-demo {
+  background-color: #ffffff !important;
+}
+
+/* Forcer le fond de tous les éléments de timeline */
+div[class*="w-full bg-\[#38414a\]"] {
+  background-color: #ffffff !important;
+}
+
+/* Override spécifique pour le conteneur timeline */
+.w-full.font-sans {
+  background-color: #ffffff !important;
+}
+
+/* Cartes de contenu de la timeline */
+.timeline-item .relative {
+  background-color: #ffffff !important;
+}
+
+.timeline-item div {
+  background-color: #ffffff !important;
+}
+
+/* Override des couleurs de texte pour les titres */
+h1, h2, h3, h4, h5, h6 {
+  color: #000000 !important;
+}
+
+/* Assurer que les paragraphes sont lisibles */
+p {
+  color: rgba(0, 0, 0, 0.8) !important;
+}
+
+/* Override des couleurs de background pour les cartes */
+.card {
+  background-color: #000000 !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Assurer que les boutons sont cohérents */
+button {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+button:hover {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Override des couleurs de focus pour les inputs */
+input:focus, textarea:focus {
+  border-color: #ffffff !important;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Assurer que le menu est visible */
+.stgm-toggle {
+  color: #000000 !important;
+  border-color: #ffffff !important;
+  z-index: 1001 !important;
+}
+
+.stgm-toggle-bar {
+  background-color: #ffffff !important;
+}
+
+.stgm-panel {
+  background-color: rgba(0, 0, 0, 0.95) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.stgm-item {
+  color: #000000 !important;
+}
+
+.stgm-item:hover {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* Assurer que les éléments du menu sont visibles */
+.stgm-text {
+  color: #000000 !important;
+}
+
+.stgm-social {
+  color: #000000 !important;
+}
+
+.stgm-social:hover {
+  color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* StaggeredMenu - Z-index élevé et couleurs bleues */
+.staggered-menu-wrapper {
+  z-index: 9999 !important;
+}
+
+.staggered-menu-wrapper.fixed-wrapper {
+  z-index: 9999 !important;
+}
+
+.staggered-menu-header {
+  z-index: 10000 !important;
+}
+
+.sm-toggle {
+  z-index: 10001 !important;
+}
+
+.staggered-menu-panel {
+  z-index: 9998 !important;
+}
+
+.sm-prelayers {
+  z-index: 9997 !important;
+}
+
+/* Couleurs noir, gris et blanc pour le StaggeredMenu */
+.sm-prelayer {
+  background: linear-gradient(135deg, #ffffff, #f8f9fa, #e9ecef, #dee2e6) !important;
+}
+
+.staggered-menu-panel {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.95), rgba(64, 64, 64, 0.9)) !important;
+  border: 1px solid rgba(128, 128, 128, 0.3) !important;
+}
+
+.sm-panel-item {
+  color: #000000 !important;
+}
+
+.sm-panel-item:hover {
+  color: #a0a0a0 !important;
+  background-color: rgba(128, 128, 128, 0.1) !important;
+}
+
+.sm-panel-itemLabel {
+  color: #000000 !important;
+}
+
+.sm-socials-title {
+  color: #a0a0a0 !important;
+}
+
+.sm-socials-link {
+  color: #000000 !important;
+}
+
+.sm-socials-link:hover {
+  color: #a0a0a0 !important;
+}
